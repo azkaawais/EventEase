@@ -1,10 +1,10 @@
-EventEase
+**EventEase**
 
-Discover campus events. Register with ease.
+*Discover campus events. Register with ease.*
 
 EventEase is an Android app for browsing college events and registering as a participant or volunteer. It was built as a mobile application development project using Java and XML.
 
-Features
+**Features**
 
 Browse upcoming campus events and view their details
 
