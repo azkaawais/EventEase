@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/canvas">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/confirmToolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/surface" app:navigationIcon="@drawable/ic_back" app:title="@string/registration_complete" app:titleTextColor="@color/ink" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/registration_complete" android:textColor="@color/ink" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="@string/registration_confirmation" android:textColor="@color/muted" />
+            <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" app:cardBackgroundColor="@color/surface" app:cardCornerRadius="16dp" app:strokeColor="@color/line" app:strokeWidth="1dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+                    <TextView android:id="@+id/confirmName" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmRoll" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmPhone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmGender" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmDepartment" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmEvent" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmType" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                    <TextView android:id="@+id/confirmLunch" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="5dp" android:textColor="@color/ink" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:gravity="center" android:text="@string/registration_number_label" android:textColor="@color/muted" android:textSize="11sp" android:textStyle="bold" />
+            <TextView android:id="@+id/registrationNumber" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:gravity="center" android:textColor="@color/brand" android:textSize="22sp" android:textStyle="bold" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/doneButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" android:text="@string/done" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

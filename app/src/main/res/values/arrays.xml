@@ -1,0 +1,28 @@
+<resources>
+    <string-array name="departments">
+        <item>Choose department</item><item>Computer Science</item><item>Software Engineering</item>
+        <item>Information Technology</item><item>Business Administration</item><item>Electrical Engineering</item>
+    </string-array>
+    <string-array name="event_names">
+        <item>Campus CodeFest</item><item>Spring Sports Gala</item><item>Career &amp; Innovation Summit</item><item>Culture on Campus</item>
+    </string-array>
+    <string-array name="event_dates"><item>12 Feb 2027</item><item>19 Feb 2027</item><item>25 Feb 2027</item><item>05 Mar 2027</item></string-array>
+    <string-array name="event_times"><item>9:30 AM</item><item>2:00 PM</item><item>10:00 AM</item><item>6:00 PM</item></string-array>
+    <string-array name="event_venues"><item>Innovation Hall</item><item>University Sports Ground</item><item>Central Auditorium</item><item>Student Courtyard</item></string-array>
+    <string-array name="event_organisers"><item>Computing Society</item><item>Sports Council</item><item>Career Services Office</item><item>Arts &amp; Culture Society</item></string-array>
+    <string-array name="event_phones"><item>03001234567</item><item>03007654321</item><item>03005551234</item><item>03009998877</item></string-array>
+    <string-array name="event_websites"><item>https://www.example.edu.pk/codefest</item><item>https://www.example.edu.pk/sports-gala</item><item>https://www.example.edu.pk/career-summit</item><item>https://www.example.edu.pk/culture-night</item></string-array>
+    <string-array name="event_seats"><item>120</item><item>80</item><item>150</item><item>200</item></string-array>
+    <string-array name="event_descriptions">
+        <item>Build, learn and meet the campus developer community. Join beginner-friendly coding challenges, short talks and a team showcase.</item>
+        <item>A full afternoon of friendly competition, team games and campus spirit. Students of every experience level are welcome.</item>
+        <item>Meet alumni and local employers, explore new ideas and hear practical advice about internships and early careers.</item>
+        <item>Celebrate music, food and performances from across our student community in an evening made by students.</item>
+    </string-array>
+    <string-array name="event_rules">
+        <item>Bring your student card. Teams may have up to four members. Follow organiser instructions in the hall.</item>
+        <item>Wear comfortable sports clothes. Register as a participant or volunteer. Respect all players and officials.</item>
+        <item>Bring your student card. Arrive ten minutes early and keep questions respectful during the speaker sessions.</item>
+        <item>Keep the courtyard tidy. Performers should check in with the organiser before the programme begins.</item>
+    </string-array>
+</resources>

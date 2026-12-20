@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/canvas">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/detailToolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" android:background="@color/surface" app:navigationIcon="@drawable/ic_back" app:title="@string/event_details" app:titleTextColor="@color/ink" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal" android:padding="14dp">
+        <ImageView android:id="@+id/detailBanner" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="0.9" android:contentDescription="@string/event_banner_description" android:scaleType="centerCrop" />
+        <ScrollView android:layout_width="0dp" android:layout_height="match_parent" android:layout_marginStart="16dp" android:layout_weight="1.1">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:id="@+id/detailTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/ink" android:textSize="24sp" android:textStyle="bold" />
+                <TextView android:id="@+id/detailDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:textColor="@color/brand" android:textStyle="bold" />
+                <TextView android:id="@+id/detailVenue" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/muted" />
+                <TextView android:id="@+id/detailOrganiser" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/muted" />
+                <TextView android:id="@+id/detailSeats" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/brand" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/detail_about_event" android:textColor="@color/muted" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/detailDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/ink_soft" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="@string/event_rules" android:textColor="@color/muted" android:textSize="11sp" android:textStyle="bold" />
+                <TextView android:id="@+id/detailRules" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textColor="@color/ink_soft" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/registerNowButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="9dp" android:text="@string/register_now" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <com.google.android.material.button.MaterialButton android:id="@+id/callOrganiserButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/call_organiser" android:textSize="10sp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/eventPageButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:layout_weight="1" android:text="@string/event_page" android:textSize="10sp" />
+                    <com.google.android.material.button.MaterialButton android:id="@+id/shareEventButton" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginStart="4dp" android:layout_weight="1" android:text="@string/share_event" android:textSize="10sp" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

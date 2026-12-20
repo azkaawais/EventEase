@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">EventEase</string>
+    <string name="tagline">Your campus calendar, made easy</string>
+    <string name="tab_events">Events</string><string name="tab_register">Register</string><string name="tab_about">About</string>
+    <string name="events_eyebrow">CAMPUS LIFE, COMING UP</string><string name="events_heading">Find your next campus moment</string>
+    <string name="events_subtitle">Good ideas, good people, one campus.</string><string name="all_events">UPCOMING EVENTS</string>
+    <string name="event_details">Details</string><string name="event_date_time">%1$s  •  %2$s</string>
+    <string name="event_banner_description">Event banner</string>
+    <string name="register_for_event">Register for an event</string><string name="register_subtitle">A few details and you’re on the list.</string>
+    <string name="full_name">Full name</string><string name="roll_number">Roll number</string><string name="email_address">Email address</string>
+    <string name="phone_number">Phone number</string><string name="gender">Gender</string><string name="department">Department</string>
+    <string name="choose_department">Choose department</string><string name="choose_event">Choose event</string><string name="event_label">Event</string>
+    <string name="participation_type">Participation type</string><string name="participant">Participant</string><string name="volunteer">Volunteer</string>
+    <string name="male">Male</string><string name="female">Female</string><string name="prefer_not_to_say">Prefer not to say</string>
+    <string name="lunch_required">I need lunch</string><string name="agree_rules">I agree to follow the event rules</string>
+    <string name="submit_registration">Submit registration</string><string name="reset_form">Reset</string>
+    <string name="registration_complete">You’re on the list!</string><string name="registration_confirmation">Your registration is confirmed.</string>
+    <string name="registration_number_label">REGISTRATION NUMBER</string><string name="registration_id_format">EVT-2026-%04d</string>
+    <string name="summary_name">Name: %1$s</string><string name="summary_roll">Roll number: %1$s</string><string name="summary_email">Email: %1$s</string>
+    <string name="summary_phone">Phone: %1$s</string><string name="summary_gender">Gender: %1$s</string><string name="summary_department">Department: %1$s</string>
+    <string name="summary_event">Event: %1$s</string><string name="summary_type">Participation: %1$s</string><string name="summary_lunch">Lunch required: %1$s</string>
+    <string name="not_provided">Not provided</string><string name="yes">Yes</string><string name="no">No</string><string name="done">Done</string>
+    <string name="detail_about_event">ABOUT THIS EVENT</string><string name="event_rules">EVENT RULES</string><string name="organiser">Organiser</string>
+    <string name="seats_available">%1$s seats available</string><string name="register_now">Register now</string><string name="call_organiser">Call organiser</string>
+    <string name="event_page">Event page</string><string name="share_event">Share event</string><string name="tel_prefix">tel:</string>
+    <string name="share_title">Share with</string><string name="share_mime_type">text/plain</string>
+    <string name="share_event_text">Join me at %1$s on %2$s at %3$s. Find it in EventEase.</string><string name="share_app_text">Find and register for campus events with EventEase.</string>
+    <string name="about_eyebrow">A LITTLE MORE ABOUT US</string><string name="about_title">Campus life happens together.</string>
+    <string name="about_body">EventEase helps students discover talks, competitions, sports and community events. Browse what’s coming up, see the details and register in a few clear steps.</string>
+    <string name="about_values_title">Made for your campus</string><string name="about_values_body">One place for useful events, friendly organisers and easy registration. Event details are sample information for this class project.</string>
+    <string name="visit_college_site">Visit college website</string><string name="share_eventease">Share EventEase</string>
+    <string name="college_website">https://www.example.edu.pk</string>
+    <string name="menu_help">Help</string><string name="menu_clear_form">Clear form</string><string name="menu_about">About EventEase</string>
+    <string name="help_title">How to register</string><string name="help_body">Browse the Events tab and tap Details. Choose Register now to open the form with that event selected. Complete each field, agree to the rules, then submit to see your confirmation number.</string>
+    <string name="got_it">Got it</string><string name="clear_form_title">Clear registration form?</string>
+    <string name="clear_form_message">This will remove the details entered on this screen.</string><string name="clear_form_open_message">Open the registration tab to clear its fields.</string>
+    <string name="clear_form_action">Clear fields</string><string name="open_register">Open registration</string><string name="cancel">Cancel</string>
+    <string name="error_name">Enter at least 3 characters.</string><string name="error_roll">Enter your roll number.</string>
+    <string name="error_email">Enter a valid email address.</string><string name="error_phone">Use 11 digits starting with 03.</string>
+    <string name="error_gender">Choose a gender option.</string><string name="error_participation">Choose participant or volunteer.</string>
+    <string name="error_agreement">Please agree to the event rules.</string>
+    <string name="notification_channel_name">Event registrations</string><string name="notification_channel_description">Confirmation alerts for EventEase registrations</string>
+    <string name="notification_title">Registration confirmed</string><string name="notification_body">You’re registered for %1$s.</string>
+    <string name="notification_number">Your confirmation number is %1$s.</string>
+    <string name="home_quick_register">Ready to join something?</string><string name="home_register_button">Start a registration</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#17243A</color><color name="ink_soft">#46566E</color><color name="muted">#74839A</color>
+    <color name="brand">#3658C8</color><color name="brand_dark">#203B91</color><color name="brand_pale">#E9EEFF</color>
+    <color name="teal">#0B8F88</color><color name="teal_pale">#E5F6F3</color><color name="gold">#F2B84B</color>
+    <color name="canvas">#F5F7FB</color><color name="surface">#FFFFFF</color><color name="line">#DFE5EF</color>
+    <color name="danger">#B3261E</color><color name="white">#FFFFFFFF</color><color name="black">#FF000000</color>
+</resources>
